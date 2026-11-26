@@ -1,255 +1,784 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="#102b49" name="theme-color"/>
+
 <title>Nile Academy | Advanced Endovascular Course</title>
+
 <link href="styles.css" rel="stylesheet"/>
+
+<style>
+/* MARQUEE ANIMATION */
+
+.marquee {
+    width: 100%;
+    overflow: hidden;
+    background: #102b49;
+    padding: 18px 0;
+    white-space: nowrap;
+    position: relative;
+    display: block;
+}
+
+.marquee-track {
+    display: flex;
+    width: max-content;
+    animation: marquee-right 25s linear infinite;
+}
+
+.marquee-content {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    gap: 38px;
+    padding-right: 38px;
+}
+
+.marquee-content span {
+    color: #fff;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.marquee-content i {
+    color: #e94b68;
+    font-size: 15px;
+    font-style: normal;
+}
+
+@keyframes marquee-right {
+    from {
+        transform: translateX(-50%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+.marquee:hover .marquee-track {
+    animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .marquee-track {
+        animation: none;
+    }
+}
+</style>
+
 </head>
+
 <body>
+
 <header>
 <nav class="wrap">
+
 <a class="brand" href="#home">
-<img alt="Nile Heart Academy logo" class="academy-logo top-logo" src="nile-heart-academy-logo.jpg"/>
-<span>NILE HEART ACADEMY<small>ADVANCED MEDICAL EDUCATION</small></span>
+<img alt="Nile Heart Academy logo"
+class="academy-logo top-logo"
+src="nile-heart-academy-logo.jpg"/>
+
+<span>
+NILE HEART ACADEMY
+<small>ADVANCED MEDICAL EDUCATION</small>
+</span>
 </a>
+
 <div class="links">
 <a href="#overview">Overview</a>
 <a href="#program">Program</a>
 <a href="#faculty">Faculty</a>
 <a href="#academy">Academy</a>
 </div>
+
 <a class="navbtn" href="#register">Register ↗</a>
+
 </nav>
 </header>
 
 <main>
+
+<!-- HERO SECTION -->
+
 <section class="hero" id="home">
+
 <div class="wrap hero-grid">
+
 <div>
+
 <div class="eyebrow">Nile Academy presents</div>
-<h1>NILE ACADEMY<br/><span>ADVANCED</span> ENDOVASCULAR COURSE<span style="display:inline">.</span></h1>
-<p class="lead">A focused educational experience in aortic and peripheral endovascular interventions.</p>
+
+<h1>
+NILE ACADEMY<br/>
+<span>ADVANCED</span> ENDOVASCULAR COURSE<span style="display:inline">.</span>
+</h1>
+
+<p class="lead">
+A focused educational experience in aortic and peripheral endovascular interventions.
+</p>
+
 <div class="meta">
-<div><b>Friday – Saturday</b><small>January · Cairo</small></div>
-<div><b>Two-day intensive</b><small>Scientific program</small></div>
-<div><b>Lectures + Hands-on</b><small>Learning format</small></div>
+
+<div>
+<b>Friday – Saturday</b>
+<small>January · Cairo</small>
 </div>
+
+<div>
+<b>Two-day intensive</b>
+<small>Scientific program</small>
+</div>
+
+<div>
+<b>Lectures + Hands-on</b>
+<small>Learning format</small>
+</div>
+
+</div>
+
 <div class="hero-actions">
-<a class="btn" href="#register">Explore registration ↗</a>
-<a class="underlink" href="#program">Discover the program ↓</a>
+
+<a class="btn" href="#register">
+Explore registration ↗
+</a>
+
+<a class="underlink" href="#program">
+Discover the program ↓
+</a>
+
 </div>
+
 </div>
+
 <div class="art">
+
 <div class="orb a"></div>
 <div class="orb b"></div>
+
 <div class="vesselbox">
+
 <svg fill="none" viewbox="0 0 300 360">
-<g stroke="#e94b68" stroke-linecap="round" stroke-linejoin="round" stroke-width="14">
+
+<g stroke="#e94b68"
+stroke-linecap="round"
+stroke-linejoin="round"
+stroke-width="14">
+
 <path d="M150 340V215C150 180 116 165 94 140C70 114 73 78 50 42"></path>
+
 <path d="M150 215C150 180 184 163 206 135C230 106 228 70 255 35"></path>
+
 <path d="M94 140C72 133 48 141 30 160M94 140C106 113 103 86 94 62M206 135C228 140 252 132 270 151M206 135C195 109 200 82 212 57"></path>
+
 </g>
+
 <g stroke="#ffd1d9" stroke-width="3">
 <path d="M150 340V215C150 180 116 165 94 140M150 215C150 180 184 163 206 135"></path>
 </g>
+
 <circle cx="150" cy="215" fill="white" r="7"></circle>
+
 </svg>
+
 </div>
-<div class="tag t1">AORTIC<br/>INTERVENTIONS</div>
-<div class="tag t2">PERIPHERAL<br/>INTERVENTIONS</div>
+
+<div class="tag t1">
+AORTIC<br/>INTERVENTIONS
 </div>
+
+<div class="tag t2">
+PERIPHERAL<br/>INTERVENTIONS
+</div>
+
+</div>
+
 </div>
 </section>
+
+
+<!-- MARQUEE SECTION -->
 
 <div class="marquee">
-<span>AORTIC INTERVENTIONS</span><i>✳</i>
-<span>PERIPHERAL INTERVENTIONS</span><i>✳</i>
-<span>SIMULATION-BASED TRAINING</span><i>✳</i>
-<span>ADVANCED MEDICAL EDUCATION</span><i>✳</i>
-<span>AORTIC INTERVENTIONS</span><i>✳</i>
+
+<div class="marquee-track">
+
+<div class="marquee-content">
+
+<span>AORTIC INTERVENTIONS</span>
+<i>✳</i>
+
 <span>PERIPHERAL INTERVENTIONS</span>
+<i>✳</i>
+
+<span>SIMULATION-BASED TRAINING</span>
+<i>✳</i>
+
+<span>ADVANCED MEDICAL EDUCATION</span>
+<i>✳</i>
+
 </div>
+
+<div class="marquee-content" aria-hidden="true">
+
+<span>AORTIC INTERVENTIONS</span>
+<i>✳</i>
+
+<span>PERIPHERAL INTERVENTIONS</span>
+<i>✳</i>
+
+<span>SIMULATION-BASED TRAINING</span>
+<i>✳</i>
+
+<span>ADVANCED MEDICAL EDUCATION</span>
+<i>✳</i>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- COURSE OVERVIEW -->
 
 <section id="overview">
+
 <div class="wrap">
+
 <div class="sectionhead reveal">
+
 <div>
 <div class="kicker">01 / Course overview</div>
-<h2>Focused learning.<br/>Practical perspective.</h2>
+
+<h2>
+Focused learning.<br/>
+Practical perspective.
+</h2>
 </div>
-<p class="intro">A two-day intensive workshop combining aortic and peripheral intervention topics, scientific lectures and hands-on station rotations.</p>
+
+<p class="intro">
+A two-day intensive workshop combining aortic and peripheral intervention topics, scientific lectures and hands-on station rotations.
+</p>
+
 </div>
+
 <div class="overviewgrid reveal">
+
 <div>
+
 <div class="kicker">The learning experience</div>
-<p>The course is structured around two complementary tracks: aortic interventions on Day 1, followed by peripheral interventions on Day 2. The program includes focused modules, course discussions and hands-on stations.</p>
+
+<p>
+The course is structured around two complementary tracks: aortic interventions on Day 1, followed by peripheral interventions on Day 2. The program includes focused modules, course discussions and hands-on stations.
+</p>
+
 <div class="stats">
-<div class="stat"><b>02</b><small>Course days</small></div>
-<div class="stat"><b>02</b><small>Intervention tracks</small></div>
-<div class="stat"><b>LIVE</b><small>Hands-on format</small></div>
+
+<div class="stat">
+<b>02</b>
+<small>Course days</small>
+</div>
+
+<div class="stat">
+<b>02</b>
+<small>Intervention tracks</small>
+</div>
+
+<div class="stat">
+<b>LIVE</b>
+<small>Hands-on format</small>
+</div>
+
 </div>
 </div>
-<div class="index">01<span>THE COURSE / AT A GLANCE</span></div>
+
+<div class="index">
+01
+<span>THE COURSE / AT A GLANCE</span>
+</div>
+
 </div>
 </div>
 </section>
+
+
+<!-- SCIENTIFIC PROGRAM -->
 
 <section class="program" id="program">
+
 <div class="wrap">
+
 <div class="sectionhead reveal">
+
 <div>
 <div class="kicker">02 / Scientific program</div>
-<h2>Two days.<br/>One learning journey.</h2>
+
+<h2>
+Two days.<br/>
+One learning journey.
+</h2>
 </div>
-<p class="intro">Browse the draft scientific agenda. Day 1 reflects the revised timings supplied by the academy.</p>
+
+<p class="intro">
+Browse the draft scientific agenda. Day 1 reflects the revised timings supplied by the academy.
+</p>
+
 </div>
+
 <div class="tabs reveal">
-<button class="tab active" data-tab="day1">Day 01 / Aortic</button>
-<button class="tab" data-tab="day2">Day 02 / Peripheral</button>
+
+<button class="tab active" data-tab="day1">
+Day 01 / Aortic
+</button>
+
+<button class="tab" data-tab="day2">
+Day 02 / Peripheral
+</button>
+
 </div>
+
+
+<!-- DAY 1 -->
 
 <div class="panel active" id="day1">
+
 <div class="dayhead">
-<div><h3>Day 01 — Aortic Interventions</h3><p>EVAR · TEVAR · FEVAR</p></div>
-<div class="daydate">FRIDAY<br/>DATE TO BE CONFIRMED</div>
+
+<div>
+<h3>Day 01 — Aortic Interventions</h3>
+<p>EVAR · TEVAR · FEVAR</p>
 </div>
+
+<div class="daydate">
+FRIDAY<br/>
+DATE TO BE CONFIRMED
+</div>
+
+</div>
+
 <div class="rows">
-<div class="programrow"><div class="time">09:45–10:15</div><div class="session">Registration</div><span class="dot"></span></div>
-<div class="programrow"><div class="time">10:15–10:30</div><div class="session">Welcome &amp; Course Overview</div><span class="dot"></span></div>
-<div class="programrow"><div class="time">10:30–11:40</div><div class="session">Module 1: From CTA to Treatment Strategy</div><span class="dot"></span></div>
-<div class="programrow"><div class="time">11:40–12:15</div><div class="session">Coffee Break</div><span class="dot"></span></div>
-<div class="programrow"><div class="time">12:15–13:15</div><div class="session">Module 2: Large-Bore Access Strategies</div><span class="dot"></span></div>
-<div class="programrow"><div class="time">13:15–14:15</div><div class="session">Module 3: Endograft Selection &amp; Toolkit</div><span class="dot"></span></div>
-<div class="programrow"><div class="time">14:15–15:15</div><div class="session">Lunch &amp; Industry Exhibition</div><span class="dot"></span></div>
-<div class="programrow"><div class="time">15:15–16:30</div><div class="session">Module 4: Step-by-Step Execution</div><span class="dot"></span></div>
-<div class="programrow"><div class="time">16:30–17:35</div><div class="session">Module 5: Complex Scenarios &amp; Troubleshooting</div><span class="dot"></span></div>
-<div class="programrow"><div class="time">17:35–17:50</div><div class="session">Coffee Break</div><span class="dot"></span></div>
-<div class="programrow"><div class="time">17:50–19:20</div><div class="session">Hands-on Stations (Rotation)</div><span class="dot"></span></div>
-<div class="programrow"><div class="time">19:20–19:30</div><div class="session">Summary &amp; Feedback — Close of Day 1</div><span class="dot"></span></div>
+
+<div class="programrow">
+<div class="time">09:45–10:15</div>
+<div class="session">Registration</div>
+<span class="dot"></span>
+</div>
+
+<div class="programrow">
+<div class="time">10:15–10:30</div>
+<div class="session">Welcome &amp; Course Overview</div>
+<span class="dot"></span>
+</div>
+
+<div class="programrow">
+<div class="time">10:30–11:40</div>
+<div class="session">Module 1: From CTA to Treatment Strategy</div>
+<span class="dot"></span>
+</div>
+
+<div class="programrow">
+<div class="time">11:40–12:15</div>
+<div class="session">Coffee Break</div>
+<span class="dot"></span>
+</div>
+
+<div class="programrow">
+<div class="time">12:15–13:15</div>
+<div class="session">Module 2: Large-Bore Access Strategies</div>
+<span class="dot"></span>
+</div>
+
+<div class="programrow">
+<div class="time">13:15–14:15</div>
+<div class="session">Module 3: Endograft Selection &amp; Toolkit</div>
+<span class="dot"></span>
+</div>
+
+<div class="programrow">
+<div class="time">14:15–15:15</div>
+<div class="session">Lunch &amp; Industry Exhibition</div>
+<span class="dot"></span>
+</div>
+
+<div class="programrow">
+<div class="time">15:15–16:30</div>
+<div class="session">Module 4: Step-by-Step Execution</div>
+<span class="dot"></span>
+</div>
+
+<div class="programrow">
+<div class="time">16:30–17:35</div>
+<div class="session">Module 5: Complex Scenarios &amp; Troubleshooting</div>
+<span class="dot"></span>
+</div>
+
+<div class="programrow">
+<div class="time">17:35–17:50</div>
+<div class="session">Coffee Break</div>
+<span class="dot"></span>
+</div>
+
+<div class="programrow">
+<div class="time">17:50–19:20</div>
+<div class="session">Hands-on Stations (Rotation)</div>
+<span class="dot"></span>
+</div>
+
+<div class="programrow">
+<div class="time">19:20–19:30</div>
+<div class="session">Summary &amp; Feedback — Close of Day 1</div>
+<span class="dot"></span>
+</div>
+
 </div>
 </div>
 
+
+<!-- DAY 2 -->
+
 <div class="panel" id="day2">
+
 <div class="dayhead blue">
-<div><h3>Day 02 — Peripheral Interventions</h3><p>Iliac · Femoropopliteal · Below-the-Knee</p></div>
-<div class="daydate">SATURDAY<br/>DATE TO BE CONFIRMED</div>
+
+<div>
+<h3>Day 02 — Peripheral Interventions</h3>
+<p>Iliac · Femoropopliteal · Below-the-Knee</p>
 </div>
+
+<div class="daydate">
+SATURDAY<br/>
+DATE TO BE CONFIRMED
+</div>
+
+</div>
+
 <div class="rows">
-<div class="programrow"><div class="time">10:00–10:30</div><div class="session">Registration</div><span class="dot"></span></div>
-<div class="programrow"><div class="time">10:30–10:45</div><div class="session">Welcome &amp; Course Objectives</div><span class="dot"></span></div>
-<div class="programrow"><div class="time">10:45–11:55</div><div class="session">Session 1: Patient Selection &amp; Planning</div><span class="dot"></span></div>
-<div class="programrow"><div class="time">11:55–12:15</div><div class="session">Coffee Break</div><span class="dot"></span></div>
-<div class="programrow"><div class="time">12:15–13:15</div><div class="session">Session 2: Access &amp; Material Selection</div><span class="dot"></span></div>
-<div class="programrow"><div class="time">13:15–14:15</div><div class="session">Lunch &amp; Industry Exhibition</div><span class="dot"></span></div>
-<div class="programrow"><div class="time">14:15–15:15</div><div class="session">Session 3: Aorto-Iliac Interventions</div><span class="dot"></span></div>
-<div class="programrow"><div class="time">15:15–16:15</div><div class="session">Session 4: Femoropopliteal Interventions</div><span class="dot"></span></div>
-<div class="programrow"><div class="time">16:15–16:45</div><div class="session">Session 5: Below-the-Knee Interventions</div><span class="dot"></span></div>
-<div class="programrow"><div class="time">16:45–17:15</div><div class="session">Session 6: Complications &amp; Bailout</div><span class="dot"></span></div>
-<div class="programrow"><div class="time">17:15–18:45</div><div class="session">Hands-on Stations (Rotation)</div><span class="dot"></span></div>
-<div class="programrow"><div class="time">18:45–19:00</div><div class="session">Summary &amp; Feedback — Close of Day 2</div><span class="dot"></span></div>
+
+<div class="programrow">
+<div class="time">10:00–10:30</div>
+<div class="session">Registration</div>
+<span class="dot"></span>
+</div>
+
+<div class="programrow">
+<div class="time">10:30–10:45</div>
+<div class="session">Welcome &amp; Course Objectives</div>
+<span class="dot"></span>
+</div>
+
+<div class="programrow">
+<div class="time">10:45–11:55</div>
+<div class="session">Session 1: Patient Selection &amp; Planning</div>
+<span class="dot"></span>
+</div>
+
+<div class="programrow">
+<div class="time">11:55–12:15</div>
+<div class="session">Coffee Break</div>
+<span class="dot"></span>
+</div>
+
+<div class="programrow">
+<div class="time">12:15–13:15</div>
+<div class="session">Session 2: Access &amp; Material Selection</div>
+<span class="dot"></span>
+</div>
+
+<div class="programrow">
+<div class="time">13:15–14:15</div>
+<div class="session">Lunch &amp; Industry Exhibition</div>
+<span class="dot"></span>
+</div>
+
+<div class="programrow">
+<div class="time">14:15–15:15</div>
+<div class="session">Session 3: Aorto-Iliac Interventions</div>
+<span class="dot"></span>
+</div>
+
+<div class="programrow">
+<div class="time">15:15–16:15</div>
+<div class="session">Session 4: Femoropopliteal Interventions</div>
+<span class="dot"></span>
+</div>
+
+<div class="programrow">
+<div class="time">16:15–16:45</div>
+<div class="session">Session 5: Below-the-Knee Interventions</div>
+<span class="dot"></span>
+</div>
+
+<div class="programrow">
+<div class="time">16:45–17:15</div>
+<div class="session">Session 6: Complications &amp; Bailout</div>
+<span class="dot"></span>
+</div>
+
+<div class="programrow">
+<div class="time">17:15–18:45</div>
+<div class="session">Hands-on Stations (Rotation)</div>
+<span class="dot"></span>
+</div>
+
+<div class="programrow">
+<div class="time">18:45–19:00</div>
+<div class="session">Summary &amp; Feedback — Close of Day 2</div>
+<span class="dot"></span>
+</div>
+
 </div>
 </div>
-<div class="note">Day 2 timings and all calendar dates remain subject to confirmation and further program revisions.</div>
+
+<div class="note">
+Day 2 timings and all calendar dates remain subject to confirmation and further program revisions.
+</div>
+
 </div>
 </section>
 
+
+<!-- FACULTY -->
+
 <section class="faculty" id="faculty">
+
 <div class="wrap">
+
 <div class="sectionhead reveal">
+
 <div>
 <div class="kicker">03 / Course leadership</div>
 <h2>Meet the faculty.</h2>
 </div>
-<p class="intro">Learn from experienced vascular and endovascular specialists leading the course.</p>
+
+<p class="intro">
+Learn from experienced vascular and endovascular specialists leading the course.
+</p>
+
 </div>
+
 <div class="facultygrid reveal">
+
 <article class="person">
-<div class="portrait"><img alt="Dr. Kareem El Sherbiny" loading="lazy" src="dr-kareem-el-sherbiny.jpg"/></div>
+
+<div class="portrait">
+<img alt="Dr. Kareem El Sherbiny"
+loading="lazy"
+src="dr-kareem-el-sherbiny.jpg"/>
+</div>
+
 <div class="personinfo">
+
 <div class="role">Course Director</div>
+
 <h3>Dr. Kareem El Sherbiny</h3>
+
 <div class="credential">MD, FEBVS</div>
-<div class="bio">Chief of Vascular and Endovascular Surgery, Paul Gerhardt Teaching Hospital, Wittenberg, Germany. Certified Expert of Endovascular Surgery.</div>
+
+<div class="bio">
+Chief of Vascular and Endovascular Surgery, Paul Gerhardt Teaching Hospital, Wittenberg, Germany. Certified Expert of Endovascular Surgery.
+</div>
+
 </div>
 </article>
+
+
 <article class="person">
-<div class="portrait"><img alt="Dr. Mohamed Ismail" loading="lazy" src="dr-mohamed-ismail.jpg"/></div>
+
+<div class="portrait">
+<img alt="Dr. Mohamed Ismail"
+loading="lazy"
+src="dr-mohamed-ismail.jpg"/>
+</div>
+
 <div class="personinfo">
+
 <div class="role">Course Director</div>
+
 <h3>Dr. Mohamed Ismail</h3>
-<div class="credential">Senior Consultant of Vascular and Endovascular Surgery</div>
-<div class="bio">Deputy Director of Vascular Surgery Department, Paul Gerhardt Teaching Hospital, Wittenberg, Germany.</div>
+
+<div class="credential">
+Senior Consultant of Vascular and Endovascular Surgery
+</div>
+
+<div class="bio">
+Deputy Director of Vascular Surgery Department, Paul Gerhardt Teaching Hospital, Wittenberg, Germany.
+</div>
+
 </div>
 </article>
+
+
 <article class="person">
-<div class="portrait"><img alt="Dr. Ahmed Eid" loading="lazy" src="dr-ahmed-eid.jpg"/></div>
+
+<div class="portrait">
+<img alt="Dr. Ahmed Eid"
+loading="lazy"
+src="dr-ahmed-eid.jpg"/>
+</div>
+
 <div class="personinfo">
+
 <div class="role">Course Director</div>
+
 <h3>Dr. Ahmed Eid</h3>
+
 <div class="credential">FSCAI</div>
-<div class="bio">Head of Interventional Angiology &amp; Vascular Medicine, Klinikum Itzehoe, Germany.</div>
+
+<div class="bio">
+Head of Interventional Angiology &amp; Vascular Medicine, Klinikum Itzehoe, Germany.
+</div>
+
 </div>
 </article>
+
 </div>
 </div>
 </section>
 
+
+<!-- LEARNING FORMAT -->
+
 <section>
+
 <div class="wrap">
+
 <div class="sectionhead reveal">
+
 <div>
 <div class="kicker">04 / Learning format</div>
 <h2>Beyond the lecture room.</h2>
 </div>
-<p class="intro">A mix of structured teaching and practical learning formats throughout the course.</p>
+
+<p class="intro">
+A mix of structured teaching and practical learning formats throughout the course.
+</p>
+
 </div>
+
 <div class="features reveal">
-<div class="feature"><div class="num">01</div><h3>Didactic Lectures</h3><p>Focused modules across aortic and peripheral intervention topics.</p></div>
-<div class="feature"><div class="num">02</div><h3>Simulation-Based Training</h3><p>Simulation-based learning as part of the intensive workshop.</p></div>
-<div class="feature"><div class="num">03</div><h3>Hands-on Stations</h3><p>Rotational hands-on stations included in both days of the draft program.</p></div>
+
+<div class="feature">
+<div class="num">01</div>
+<h3>Didactic Lectures</h3>
+<p>Focused modules across aortic and peripheral intervention topics.</p>
+</div>
+
+<div class="feature">
+<div class="num">02</div>
+<h3>Simulation-Based Training</h3>
+<p>Simulation-based learning as part of the intensive workshop.</p>
+</div>
+
+<div class="feature">
+<div class="num">03</div>
+<h3>Hands-on Stations</h3>
+<p>Rotational hands-on stations included in both days of the draft program.</p>
+</div>
+
 </div>
 </div>
 </section>
+
+
+<!-- REGISTRATION -->
 
 <section class="cta" id="register">
+
 <div class="wrap ctainner">
+
 <div>
-<div class="kicker" style="color:#ffd6df">05 / Registration</div>
-<h2>Take your next step in endovascular education.</h2>
-<p>Registration details will be announced by Nile Academy. The official registration link will be connected here.</p>
+
+<div class="kicker" style="color:#ffd6df">
+05 / Registration
 </div>
-<a class="btn" href="mailto:info@nileacademy.com?subject=Advanced%20Endovascular%20Course%20Registration">Registration link soon ↗</a>
+
+<h2>
+Take your next step in endovascular education.
+</h2>
+
+<p>
+Registration details will be announced by Nile Academy. The official registration link will be connected here.
+</p>
+
+</div>
+
+<a class="btn"
+href="mailto:info@nileacademy.com?subject=Advanced%20Endovascular%20Course%20Registration">
+Registration link soon ↗
+</a>
+
 </div>
 </section>
+
+
+<!-- ACADEMY -->
 
 <section class="about" id="academy">
+
 <div class="wrap aboutgrid">
+
 <div class="aboutmark">
-<img alt="Nile Heart Academy logo" class="academy-logo about-logo" src="nile-heart-academy-logo.jpg"/>
+
+<img alt="Nile Heart Academy logo"
+class="academy-logo about-logo"
+src="nile-heart-academy-logo.jpg"/>
+
 </div>
+
 <div class="aboutcopy">
+
 <div class="kicker">06 / The academy</div>
+
 <h2>Nile Academy.</h2>
-<p>A medical education platform dedicated to advancing cardiovascular knowledge and practical clinical skills.</p>
-<a class="underlink" href="https://nileheartacademy.com/" target="_blank" rel="noopener noreferrer">Official academy website ↗</a>
+
+<p>
+A medical education platform dedicated to advancing cardiovascular knowledge and practical clinical skills.
+</p>
+
+<a class="underlink"
+href="https://nileheartacademy.com/"
+target="_blank"
+rel="noopener noreferrer">
+Official academy website ↗
+</a>
+
 </div>
 </div>
 </section>
+
 </main>
 
+
+<!-- FOOTER -->
+
 <footer class="footer">
+
 <div class="wrap footerinner">
+
 <div class="footerbrand">
-<img alt="Nile Heart Academy logo" class="academy-logo footer-logo" src="nile-heart-academy-logo.jpg"/>
-<strong>NILE HEART ACADEMY</strong> / ADVANCED ENDOVASCULAR COURSE
+
+<img alt="Nile Heart Academy logo"
+class="academy-logo footer-logo"
+src="nile-heart-academy-logo.jpg"/>
+
+<strong>NILE HEART ACADEMY</strong>
+/ ADVANCED ENDOVASCULAR COURSE
+
 </div>
-<div>Medical education · Cairo</div>
+
+<div>
+Medical education · Cairo
+</div>
+
 </div>
 </footer>
 
-<script defer="True" src="main.js"></script>
+
+<script defer src="main.js"></script>
+
 </body>
 </html>
